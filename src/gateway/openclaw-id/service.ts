@@ -973,6 +973,8 @@ export function createOpenClawIdService(params: {
     },
 
     linkStatus: ownerLinkStatus,
+    describeMemberActivity: (keys: readonly string[]) =>
+      browserEffects?.describeActivity?.(keys) ?? {},
 
     async ownerBinding() {
       return (await getAuthority()).current()?.binding ?? null;
