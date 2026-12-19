@@ -808,7 +808,7 @@ export function createOpenClawIdService(params: {
     enabled,
     scheduledOwner(peerKey, recorded) {
       const current = admittedBrowser;
-      if (!enabled() || !params.v2) {
+      if (!enabled() || !v2) {
         return undefined;
       }
       if (!authority) {
